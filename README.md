@@ -40,7 +40,7 @@ rag_multi_pdf/
 - Python 3.12 or higher
 - Google API key for Gemini AI and **You can use any llm api key but need to change in rag_chain file to calling method and model name**
 
-- **Best recomandation is OpenAI**
+- **Best recomandation is OpenAI LLM**
 ```bash
 ## 1️⃣ Install OpenAI + LangChain OpenAI
 pip install openai langchain-openai
